@@ -1,0 +1,69 @@
+body {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.4), 
+        rgba(0, 0, 0, 0.4)
+    ), url("city.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    text-align: center;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.8);
+    font-size: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+#clock-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100px;
+    width: 520px;
+    background: rgba(255, 255, 255, 0.1); /* glass effect */
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#clock-container:hover {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+    transform: scale(1.03);
+}
+
+#clock {
+    font-family: 'Orbitron', sans-serif; 
+    font-size: 55px;
+    font-weight: bold;
+    color: #00ffea;
+    text-shadow: 0 0 15px rgba(0, 255, 234, 0.7),
+                 0 0 30px rgba(0, 255, 234, 0.5);
+    letter-spacing: 3px;
+    animation: glowPulse 1.5s infinite alternate;
+}
+
+
+@keyframes glowPulse {
+    from {
+        text-shadow: 0 0 15px rgba(0, 255, 234, 0.7),
+                     0 0 30px rgba(0, 255, 234, 0.5);
+    }
+    to {
+        text-shadow: 0 0 25px rgba(0, 255, 234, 0.9),
+                     0 0 50px rgba(0, 255, 234, 0.7);
+    }
+}
+
+
